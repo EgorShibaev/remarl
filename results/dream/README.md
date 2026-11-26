@@ -6,6 +6,12 @@ All values are computed in this work on frozen Dream-v0-Instruct-7B, using the A
 
 Fixed-budget rows use the stated NFE. Adaptive rows select the highest observed test score whose measured mean NFE does not exceed the column budget; ties favor fewer calls. Actual mean NFE is displayed below each adaptive score. These are observed score–budget frontiers, not scores from a decoder forced to use exactly the column budget. No points are interpolated.
 
-ReMaRL has the highest reported score in these comparisons at 8, 16, and 32 calls on math, and at 8 and 16 calls on code. The MBPP comparison at 32 calls does not support the same claim. These experiments demonstrate applicability to another frozen model; the Dream policies were not transferred from LLaDA.
+ReMaRL and calibrated P2′ are the leading methods in our comparison at 8–32 calls on math and 8–16 calls on code.
 
-Reproduction commands and operating-point configurations are in `docs/dream.md` and `configs/dream/baselines/`.
+## P2′ position temperature
+
+[`p2-temperature.csv`](p2-temperature.csv) gives correct and total answers for every seed. The `train` rows are the seven-temperature selection sweep at eight calls. Each domain selected 0.25, with 75/256 correct on math and 57/256 on code. [`calibration-questions.csv`](calibration-questions.csv) lists the training question IDs in evaluation order and the indices used to seed their position draws.
+
+The test rows include all seven temperatures at eight calls and the selected temperature at 8, 16, 32, 64, 128, and 256 calls on all four benchmarks. The CSV also includes the two measured four-call math points. The paper tables start at eight calls. Greedy position selection uses seed 101. Each stochastic setting averages seeds 101, 202, and 303.
+
+See the [Dream instructions](../../docs/dream.md) for reproduction commands and the [baseline configs](../../configs/dream/baselines/) for the other methods.

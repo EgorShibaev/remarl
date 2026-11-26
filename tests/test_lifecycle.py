@@ -141,3 +141,22 @@ def test_greedy_control_ignores_position_noise():
     second = generator.generate(rows, torch.rand(8, 8, 256), True)
     assert first["tokens"] == second["tokens"]
     assert all(torch.equal(a, b) for a, b in zip(first["replay"].orders, second["replay"].orders))
+
+def test_calibration_reuses_original_noise_indices(tmp_path, monkeypatch):
+    from remarl import evaluation
+
+    draws = evaluation.draws
+    used = []
+
+    def capture(index, nfe, seed):
+        used.append(index)
+        return draws(index, nfe, seed)
+
+    monkeypatch.setattr(evaluation, "draws", capture)
+    rows = [dict(prompt_ids=[2, 3], gold={})] * 2
+    args = dict(nfe=8, seeds=[701], identity={"split": "train"}, batch_size=3)
+    engine = ToyGenerator(policy())
+    evaluate(engine, ToyScorer(), rows, tmp_path, noise_indices=[17, 2], **args)
+    assert used == [17, 2, 2]
+    with pytest.raises(ValueError, match="another evaluation"):
+        evaluate(engine, ToyScorer(), rows, tmp_path, noise_indices=[2, 17], **args)

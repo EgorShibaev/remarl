@@ -1,11 +1,11 @@
 {
-  "snapshot_epoch": 1793954037.562583,
-  "complete_observations": 230,
+  "snapshot_epoch": 1795699958,
+  "complete_observations": 272,
   "complete_per_benchmark": {
-    "GSM8K": 57,
-    "MATH500": 57,
-    "HumanEval": 58,
-    "MBPP": 58
+    "GSM8K": 68,
+    "MATH500": 68,
+    "HumanEval": 68,
+    "MBPP": 68
   },
   "column_winners": {
     "gsm8k": {
@@ -71,7 +71,7 @@
     },
     "mbpp": {
       "8": [
-        "remarl"
+        "p2-t0.25"
       ],
       "16": [
         "remarl"
@@ -105,6 +105,8 @@
     "outputs/cluster_runs/2026-10-28-dream-nfe32/evals/remarl-32k/test_gsm8k/summary.json": "b829dd07e6637c8411ec24921520bd4176b0420414ffafa44b772332327edd0a",
     "outputs/cluster_runs/2026-10-28-dream-nfe32/evals/remarl-32k/test_math/summary.json": "3a80bccd9337d2a31786f69900468df2e19a80446d5a4c8180b6b5ad3f6f0e2e",
     "outputs/cluster_runs/2026-11-04-capella-dream-joint/baseline-points.json": "a2837fbc6d2bddce97599c7e35ba16cfb8086d16fda54e4be950f41cda41f825",
-    "outputs/cluster_runs/2026-11-04-capella-dream-joint/baseline-status.json": "4c13d3636f9369ff111227ebfe9cadc6114a64a45752518ae6cb4e809ab1e88f"
+    "outputs/cluster_runs/2026-11-04-capella-dream-joint/baseline-status.json": "4c13d3636f9369ff111227ebfe9cadc6114a64a45752518ae6cb4e809ab1e88f",
+    "results/dream/p2-temperature.csv": "95b4f4e021c60fe4ab98bd80993649e8caf72c63df093c70779abb32381bfb7a",
+    "results/dream/calibration-questions.csv": "5f1e611c72e2dff7893aa979a32479fe5b2789f2f06c89ffde857e0817f91be9"
   }
 }

@@ -55,6 +55,60 @@
   },
   {
     "benchmark": "GSM8K",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 8,
+    "score": 35.88577204953247,
+    "mean_nfe": 8,
+    "receipt": "results/dream/p2-temperature.csv"
+  },
+  {
+    "benchmark": "GSM8K",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 16,
+    "score": 46.04498357341421,
+    "mean_nfe": 16,
+    "receipt": "results/dream/p2-temperature.csv"
+  },
+  {
+    "benchmark": "GSM8K",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 32,
+    "score": 51.731109426333084,
+    "mean_nfe": 32,
+    "receipt": "results/dream/p2-temperature.csv"
+  },
+  {
+    "benchmark": "GSM8K",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 64,
+    "score": 50.92241597169573,
+    "mean_nfe": 64,
+    "receipt": "results/dream/p2-temperature.csv"
+  },
+  {
+    "benchmark": "GSM8K",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 128,
+    "score": 49.35557240333586,
+    "mean_nfe": 128,
+    "receipt": "results/dream/p2-temperature.csv"
+  },
+  {
+    "benchmark": "GSM8K",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 256,
+    "score": 46.04498357341421,
+    "mean_nfe": 256,
+    "receipt": "results/dream/p2-temperature.csv"
+  },
+  {
+    "benchmark": "GSM8K",
     "family": "p2-t1",
     "section": "fixed",
     "budget": 8,
@@ -862,6 +916,60 @@
     "score": null,
     "mean_nfe": null,
     "receipt": null
+  },
+  {
+    "benchmark": "MATH500",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 8,
+    "score": 16.400000000000002,
+    "mean_nfe": 8,
+    "receipt": "results/dream/p2-temperature.csv"
+  },
+  {
+    "benchmark": "MATH500",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 16,
+    "score": 19.066666666666666,
+    "mean_nfe": 16,
+    "receipt": "results/dream/p2-temperature.csv"
+  },
+  {
+    "benchmark": "MATH500",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 32,
+    "score": 20.066666666666666,
+    "mean_nfe": 32,
+    "receipt": "results/dream/p2-temperature.csv"
+  },
+  {
+    "benchmark": "MATH500",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 64,
+    "score": 18.533333333333335,
+    "mean_nfe": 64,
+    "receipt": "results/dream/p2-temperature.csv"
+  },
+  {
+    "benchmark": "MATH500",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 128,
+    "score": 15.066666666666668,
+    "mean_nfe": 128,
+    "receipt": "results/dream/p2-temperature.csv"
+  },
+  {
+    "benchmark": "MATH500",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 256,
+    "score": 14.6,
+    "mean_nfe": 256,
+    "receipt": "results/dream/p2-temperature.csv"
   },
   {
     "benchmark": "MATH500",
@@ -1675,6 +1783,60 @@
   },
   {
     "benchmark": "HumanEval",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 8,
+    "score": 19.51219512195122,
+    "mean_nfe": 8,
+    "receipt": "results/dream/p2-temperature.csv"
+  },
+  {
+    "benchmark": "HumanEval",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 16,
+    "score": 29.471544715447152,
+    "mean_nfe": 16,
+    "receipt": "results/dream/p2-temperature.csv"
+  },
+  {
+    "benchmark": "HumanEval",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 32,
+    "score": 32.520325203252035,
+    "mean_nfe": 32,
+    "receipt": "results/dream/p2-temperature.csv"
+  },
+  {
+    "benchmark": "HumanEval",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 64,
+    "score": 37.39837398373984,
+    "mean_nfe": 64,
+    "receipt": "results/dream/p2-temperature.csv"
+  },
+  {
+    "benchmark": "HumanEval",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 128,
+    "score": 37.60162601626016,
+    "mean_nfe": 128,
+    "receipt": "results/dream/p2-temperature.csv"
+  },
+  {
+    "benchmark": "HumanEval",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 256,
+    "score": 36.99186991869919,
+    "mean_nfe": 256,
+    "receipt": "results/dream/p2-temperature.csv"
+  },
+  {
+    "benchmark": "HumanEval",
     "family": "p2-t1",
     "section": "fixed",
     "budget": 8,
@@ -2482,6 +2644,60 @@
     "score": null,
     "mean_nfe": null,
     "receipt": null
+  },
+  {
+    "benchmark": "MBPP",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 8,
+    "score": 30.666666666666668,
+    "mean_nfe": 8,
+    "receipt": "results/dream/p2-temperature.csv"
+  },
+  {
+    "benchmark": "MBPP",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 16,
+    "score": 39.93333333333333,
+    "mean_nfe": 16,
+    "receipt": "results/dream/p2-temperature.csv"
+  },
+  {
+    "benchmark": "MBPP",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 32,
+    "score": 46.199999999999996,
+    "mean_nfe": 32,
+    "receipt": "results/dream/p2-temperature.csv"
+  },
+  {
+    "benchmark": "MBPP",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 64,
+    "score": 48.333333333333336,
+    "mean_nfe": 64,
+    "receipt": "results/dream/p2-temperature.csv"
+  },
+  {
+    "benchmark": "MBPP",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 128,
+    "score": 50.333333333333336,
+    "mean_nfe": 128,
+    "receipt": "results/dream/p2-temperature.csv"
+  },
+  {
+    "benchmark": "MBPP",
+    "family": "p2-t0.25",
+    "section": "fixed",
+    "budget": 256,
+    "score": 50.93333333333334,
+    "mean_nfe": 256,
+    "receipt": "results/dream/p2-temperature.csv"
   },
   {
     "benchmark": "MBPP",

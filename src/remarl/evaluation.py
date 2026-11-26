@@ -13,12 +13,18 @@ from .runtime import (Generator, load_policy, configure_compute,
 from .sampling import draws, P2Scores
 
 
-def evaluate(generator, scorer, rows, output, *, nfe, seeds, identity, batch_size=8):
+def evaluate(generator, scorer, rows, output, *, nfe, seeds, identity, batch_size=8, noise_indices=None):
     if not rows or batch_size < 1 or not seeds or len(set(seeds)) != len(seeds):
         raise ValueError("Provide nonempty rows, unique seeds, and a positive batch size")
     output = Path(output)
     output.mkdir(parents=True, exist_ok=True)
     request = dict(identity, nfe=nfe, seeds=list(seeds), count=len(rows), batch_size=batch_size)
+    if noise_indices is None:
+        noise_indices = range(len(rows))
+    else:
+        if len(noise_indices) != len(rows) or len(set(noise_indices)) != len(rows):
+            raise ValueError("Provide one distinct noise index per evaluation question")
+        request["noise_indices"] = list(noise_indices)
     request_path = output / "evaluation.json"
     if request_path.exists():
         previous = json.loads(request_path.read_text())
@@ -46,7 +52,7 @@ def evaluate(generator, scorer, rows, output, *, nfe, seeds, identity, batch_siz
             indices = list(range(start, min(start + batch_size, len(rows))))
             real = len(indices)
             indices += [indices[-1]] * (batch_size - real)
-            uniforms = torch.stack([draws(i, nfe, seed) for i in indices], 1)
+            uniforms = torch.stack([draws(noise_indices[i], nfe, seed) for i in indices], 1)
             result = generator.generate([rows[i] for i in indices], uniforms, False)
             answers = scorer(result["tokens"][:real], [rows[i]["gold"] for i in indices[:real]])
             for i, tokens, answer in zip(indices[:real], result["tokens"][:real], answers):

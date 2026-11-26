@@ -2068,5 +2068,383 @@
     "low": 42.8,
     "high": 42.8,
     "source": "adaptive/klass/math/32/1.0/test_math"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_gsm8k",
+    "nfe": 4,
+    "score": 15.61789234268385,
+    "low": 14.25322213798332,
+    "high": 17.968157695223653,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.05",
+    "split": "test_gsm8k",
+    "nfe": 8,
+    "score": 8.76926964872378,
+    "low": 8.188021228203183,
+    "high": 9.173616376042457,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.1",
+    "split": "test_gsm8k",
+    "nfe": 8,
+    "score": 12.408390194591862,
+    "low": 12.282031842304777,
+    "high": 12.585291887793783,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_gsm8k",
+    "nfe": 8,
+    "score": 35.88577204953247,
+    "low": 34.950720242608035,
+    "high": 36.99772554965883,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.5",
+    "split": "test_gsm8k",
+    "nfe": 8,
+    "score": 28.22845590093505,
+    "low": 28.05155420773313,
+    "high": 28.354814253222138,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t2",
+    "split": "test_gsm8k",
+    "nfe": 8,
+    "score": 16.62875916098054,
+    "low": 15.390447308567095,
+    "high": 17.285822592873387,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_gsm8k",
+    "nfe": 16,
+    "score": 46.04498357341421,
+    "low": 44.730856709628505,
+    "high": 47.15693707354056,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_gsm8k",
+    "nfe": 32,
+    "score": 51.731109426333084,
+    "low": 51.0235026535254,
+    "high": 52.16072782410917,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_gsm8k",
+    "nfe": 64,
+    "score": 50.92241597169573,
+    "low": 48.824867323730096,
+    "high": 52.539802880970434,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_gsm8k",
+    "nfe": 128,
+    "score": 49.35557240333586,
+    "low": 48.44579226686884,
+    "high": 50.34116755117513,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_gsm8k",
+    "nfe": 256,
+    "score": 46.04498357341421,
+    "low": 44.88248673237301,
+    "high": 46.70204700530705,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.05",
+    "split": "test_humaneval",
+    "nfe": 8,
+    "score": 4.471544715447155,
+    "low": 3.658536585365854,
+    "high": 5.487804878048781,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.1",
+    "split": "test_humaneval",
+    "nfe": 8,
+    "score": 13.211382113821138,
+    "low": 10.365853658536585,
+    "high": 15.24390243902439,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_humaneval",
+    "nfe": 8,
+    "score": 19.51219512195122,
+    "low": 18.29268292682927,
+    "high": 20.73170731707317,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.5",
+    "split": "test_humaneval",
+    "nfe": 8,
+    "score": 13.211382113821138,
+    "low": 11.585365853658537,
+    "high": 14.634146341463415,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t2",
+    "split": "test_humaneval",
+    "nfe": 8,
+    "score": 7.926829268292683,
+    "low": 7.317073170731708,
+    "high": 8.536585365853659,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_humaneval",
+    "nfe": 16,
+    "score": 29.471544715447152,
+    "low": 28.048780487804876,
+    "high": 31.70731707317073,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_humaneval",
+    "nfe": 32,
+    "score": 32.520325203252035,
+    "low": 31.70731707317073,
+    "high": 33.53658536585366,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_humaneval",
+    "nfe": 64,
+    "score": 37.39837398373984,
+    "low": 35.97560975609756,
+    "high": 40.24390243902439,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_humaneval",
+    "nfe": 128,
+    "score": 37.60162601626016,
+    "low": 37.19512195121951,
+    "high": 38.41463414634146,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_humaneval",
+    "nfe": 256,
+    "score": 36.99186991869919,
+    "low": 35.36585365853659,
+    "high": 38.41463414634146,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_math",
+    "nfe": 4,
+    "score": 6.3999999999999995,
+    "low": 6.2,
+    "high": 6.6,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.05",
+    "split": "test_math",
+    "nfe": 8,
+    "score": 4.266666666666667,
+    "low": 3.6,
+    "high": 5.4,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.1",
+    "split": "test_math",
+    "nfe": 8,
+    "score": 6.466666666666666,
+    "low": 5.8,
+    "high": 7.0,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_math",
+    "nfe": 8,
+    "score": 16.400000000000002,
+    "low": 15.4,
+    "high": 18.0,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.5",
+    "split": "test_math",
+    "nfe": 8,
+    "score": 13.4,
+    "low": 12.6,
+    "high": 14.0,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t2",
+    "split": "test_math",
+    "nfe": 8,
+    "score": 7.333333333333333,
+    "low": 6.8,
+    "high": 7.6,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_math",
+    "nfe": 16,
+    "score": 19.066666666666666,
+    "low": 18.6,
+    "high": 19.8,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_math",
+    "nfe": 32,
+    "score": 20.066666666666666,
+    "low": 18.4,
+    "high": 21.0,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_math",
+    "nfe": 64,
+    "score": 18.533333333333335,
+    "low": 17.8,
+    "high": 19.2,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_math",
+    "nfe": 128,
+    "score": 15.066666666666668,
+    "low": 13.0,
+    "high": 17.2,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_math",
+    "nfe": 256,
+    "score": 14.6,
+    "low": 14.2,
+    "high": 15.2,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.05",
+    "split": "test_mbpp",
+    "nfe": 8,
+    "score": 2.3333333333333335,
+    "low": 1.6,
+    "high": 3.0,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.1",
+    "split": "test_mbpp",
+    "nfe": 8,
+    "score": 8.333333333333334,
+    "low": 7.8,
+    "high": 9.0,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_mbpp",
+    "nfe": 8,
+    "score": 30.666666666666668,
+    "low": 30.0,
+    "high": 31.0,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.5",
+    "split": "test_mbpp",
+    "nfe": 8,
+    "score": 27.933333333333334,
+    "low": 27.0,
+    "high": 29.4,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t2",
+    "split": "test_mbpp",
+    "nfe": 8,
+    "score": 22.066666666666666,
+    "low": 21.0,
+    "high": 23.4,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_mbpp",
+    "nfe": 16,
+    "score": 39.93333333333333,
+    "low": 38.2,
+    "high": 41.8,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_mbpp",
+    "nfe": 32,
+    "score": 46.199999999999996,
+    "low": 45.6,
+    "high": 46.8,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_mbpp",
+    "nfe": 64,
+    "score": 48.333333333333336,
+    "low": 46.8,
+    "high": 49.4,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_mbpp",
+    "nfe": 128,
+    "score": 50.333333333333336,
+    "low": 48.2,
+    "high": 51.8,
+    "source": "results/dream/p2-temperature.csv"
+  },
+  {
+    "family": "p2-t0.25",
+    "split": "test_mbpp",
+    "nfe": 256,
+    "score": 50.93333333333334,
+    "low": 50.0,
+    "high": 51.6,
+    "source": "results/dream/p2-temperature.csv"
   }
 ]

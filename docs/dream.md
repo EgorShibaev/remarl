@@ -58,6 +58,26 @@ remarl evaluate --p2-prime --nfe 8 --model assets/dream \
 
 The same evaluation options support greedy P2-prime (`--temperature 0 --seeds 101`) and position-temperature sweeps. Model and prepared-data identities are checked before evaluation.
 
+## P2′ position-temperature sweep
+
+We calibrated math and code separately at eight calls on 256 training questions per domain. The math set contains 128 GSM8K and 128 MATH questions. Code uses the NFE8 KodCode cohort. Generate one answer per question at each position temperature (0, 0.05, 0.1, 0.25, 0.5, 1, 2) with inference seed 701. The highest training accuracy selects 0.25 in both domains. Token proposals are greedy throughout.
+
+Use the prepared math data above. For code, prepare the NFE8 cohort with `remarl prepare code --raw-data assets/raw/code --model assets/dream --cohort code8 --output assets/data/dream-code8`. From the repository root, rerun calibration and then the paper's test budgets:
+
+```bash
+for dataset in dream-math dream-code8; do
+  python examples/dream/calibrate.py --model assets/dream \
+    --data "assets/data/$dataset" --output "runs/$dataset-calibration"
+  for nfe in 8 16 32 64 128 256; do
+    remarl evaluate --p2-prime --temperature 0.25 --nfe "$nfe" \
+      --model assets/dream --data "assets/data/$dataset" --backend torch \
+      --seeds 101,202,303 --batch-size 8 --output "runs/$dataset-p2-025-$nfe"
+  done
+done
+```
+
+The [recorded results](../results/dream/README.md) include the full seven-temperature test sweep at eight calls and the selected-temperature scores across budgets.
+
 ## Baselines
 
 ```bash
